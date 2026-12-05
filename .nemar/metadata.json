@@ -1,0 +1,69 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hannah Shatzer": {},
+    "Antoine Shahin": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/bt8mngzd35.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/ejn.13843",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001184",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001184",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Influence of Stimulus Reliability on Audiovisual Integration (AVOAE)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.29 GB (18 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains EEG recordings from 17 participants performing an audiovisual task designed to examine how the reliability of auditory and visual stimuli influences multisensory integration. Data were recorded with a Biosemi system at 256 Hz and converted to BIDS without altering the signal values. The dataset accompanies a study of the neurophysiology underlying audiovisual integration under varying stimulus reliability.",
+  "methods_description": "EEG was recorded with a Biosemi system and stored as BDF files with a sampling frequency of 256 Hz. The study was conducted at the Center for Mind and Brain, University of California, Davis. Participants gave informed consent. The BIDS conversion kept the signals unmodified, and only header date, patient and recording fields were anonymised.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "audiovisual integration"
+    },
+    {
+      "term": "stimulus reliability"
+    },
+    {
+      "term": "multisensory perception"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "111a68f978987cfaf89741cc4dd701e7a35e0461d9cd680332056cbd1601de52"
+}
