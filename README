@@ -1,0 +1,36 @@
+# Influence of Stimulus Reliability on Audiovisual Integration (AVOAE)
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Influence of Stimulus Reliability on Audiovisual Integration (AVOAE). This deposit contains 17 participant(s); 17 EEG recording(s); task(s): nhdeci. Source record: https://data.mendeley.com/datasets/bt8mngzd35/1.
+This BIDS dataset contains 17 recordings (17 BDF) from 17 subject labels, 28.1 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Hannah Shatzer, Antoine Shahin. "Influence of Stimulus Reliability on Audiovisual Integration (AVOAE)". https://data.mendeley.com/datasets/bt8mngzd35/1. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Influence of Stimulus Reliability on Audiovisual Integration (AVOAE), https://doi.org/10.17632/bt8mngzd35.1 (CC-BY-4.0), retrieved 2026-12-05.
+Associated publication: https://doi.org/10.1111/ejn.13843
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 17 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EDF, BDF, BrainVision or WFDB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 1 .txt file(s); everything in the 17 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 256.0 Hz.
+
+## Licence and ethics status (2026-12-05)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was conducted at the Center for Mind and Brain at the University of California, Davis and was approved by the university’s Ethics Review Board as compliant with the World Medical Association Declaration of Helsinki. Subjects signed an informed consent form per the ethical guidelines of the Ethics Review Board and were compensated monetarily for participation.
+
+## At a glance
+
+- 17 participant(s); 17 EEG recording(s); task(s): nhdeci; device (sidecar): Biosemi; sampling 256.0 Hz (conversion is signal-identical; details in Conversion above).
