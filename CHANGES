@@ -1,3 +1,11 @@
+1.0.2 2026-12-06
+  - Task label renamed from nhdeci (taken from the upstream file name, where Deci means decimated) to audiovisualsynchronyjudgement, the paper's task; TaskName, TaskDescription and Instructions added from the paper.
+  - DatasetType changed from raw to derivative and GeneratedBy added: the upstream BDF files were decimated by the data providers (record text 512 Hz, headers 256 Hz, acquisition 1024 Hz per the paper); README no longer calls them raw or signal-identical.
+  - channels.tsv: EXG1-EXG4 typed EOG; EXG5-EXG8 typed MISC and marked bad (not connected, flat); eeg.json channel counts, reference, ground, filters, manufacturer model and RecordingDuration (from the BDF header record count) corrected.
+  - Added events.tsv for all 17 recordings from the Status channel (codes as recorded) and a task-level events.json with the code descriptions from the upstream EEG_readme.txt.
+  - README rewritten: upstream title, version and DOI, participant count (17, number 16 never assigned), what the 17 NH<number>_behav.zip archives are, what was converted and left out, ethics sentence and its source, licence.
+  - SourceDatasets now carries the record version; .nemar/metadata.json description corrected. Version in dataset_description.json set to 1.0.2 (was 1.0.1).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

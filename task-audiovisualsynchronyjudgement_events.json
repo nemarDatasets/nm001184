@@ -1,0 +1,61 @@
+{
+  "onset": {
+    "Description": "Time of the first sample on which the code appears in the Status channel, in seconds from the first sample of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Triggers are treated as instantaneous markers",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Name given here to the trigger code, following the wording of the upstream EEG_readme.txt",
+    "Levels": {
+      "response_in_sync": "Response code 1: in-sync",
+      "response_out_of_sync": "Response code 2: out-of-sync",
+      "visual_mouth_movement_onset": "Stimulus code 180: Onset of visual mouth movements",
+      "acoustic_stimulus_onset": "Stimulus code 188: Onset of acoustic stimulus",
+      "acoustic_stimulus_offset": "Stimulus code 199: Offset of acoustic stimulus",
+      "visual_mouth_movement_offset": "Stimulus code 190: Offset of visual mouth movements",
+      "trial_nonblurred_32ch_250async": "Condition code 111 (trigger at onset of trial): non-blurred, 32-ch, 250 async",
+      "trial_nonblurred_32ch_375async": "Condition code 112 (trigger at onset of trial): non-blurred, 32-ch, 375 async",
+      "trial_nonblurred_32ch_500async": "Condition code 113 (trigger at onset of trial): non-blurred, 32-ch, 500 async",
+      "trial_blurred_32ch_250async": "Condition code 121 (trigger at onset of trial): blurred, 32-ch, 250 async",
+      "trial_blurred_32ch_375async": "Condition code 122 (trigger at onset of trial): blurred, 32-ch, 375 async",
+      "trial_blurred_32ch_500async": "Condition code 123 (trigger at onset of trial): blurred, 32-ch, 500 async",
+      "trial_nonblurred_4ch_250async": "Condition code 211 (trigger at onset of trial): non-blurred, 4-ch, 250 async",
+      "trial_nonblurred_4ch_375async": "Condition code 212 (trigger at onset of trial): non-blurred, 4-ch, 375 async",
+      "trial_nonblurred_4ch_500async": "Condition code 213 (trigger at onset of trial): non-blurred, 4-ch, 500 async",
+      "trial_blurred_4ch_250async": "Condition code 221 (trigger at onset of trial): blurred, 4-ch, 250 async",
+      "trial_blurred_4ch_375async": "Condition code 222 (trigger at onset of trial): blurred, 4-ch, 375 async",
+      "trial_blurred_4ch_500async": "Condition code 223 (trigger at onset of trial): blurred, 4-ch, 500 async",
+      "undocumented_code_191": "Code 191: not documented upstream (EEG_readme.txt lists no code 191). It occurs once, in sub-08, in the sample between code 190 and code 1, and 190 OR 1 = 191 bitwise, so it looks like the two codes overlapping; it is kept as recorded"
+    }
+  },
+  "value": {
+    "Description": "Trigger code exactly as recorded in the Status channel of the BDF file (lower 16 bits), as listed in the upstream EEG_readme.txt",
+    "Levels": {
+      "1": "Response code 1: in-sync",
+      "2": "Response code 2: out-of-sync",
+      "180": "Stimulus code 180: Onset of visual mouth movements",
+      "188": "Stimulus code 188: Onset of acoustic stimulus",
+      "199": "Stimulus code 199: Offset of acoustic stimulus",
+      "190": "Stimulus code 190: Offset of visual mouth movements",
+      "111": "Condition code 111 (trigger at onset of trial): non-blurred, 32-ch, 250 async",
+      "112": "Condition code 112 (trigger at onset of trial): non-blurred, 32-ch, 375 async",
+      "113": "Condition code 113 (trigger at onset of trial): non-blurred, 32-ch, 500 async",
+      "121": "Condition code 121 (trigger at onset of trial): blurred, 32-ch, 250 async",
+      "122": "Condition code 122 (trigger at onset of trial): blurred, 32-ch, 375 async",
+      "123": "Condition code 123 (trigger at onset of trial): blurred, 32-ch, 500 async",
+      "211": "Condition code 211 (trigger at onset of trial): non-blurred, 4-ch, 250 async",
+      "212": "Condition code 212 (trigger at onset of trial): non-blurred, 4-ch, 375 async",
+      "213": "Condition code 213 (trigger at onset of trial): non-blurred, 4-ch, 500 async",
+      "221": "Condition code 221 (trigger at onset of trial): blurred, 4-ch, 250 async",
+      "222": "Condition code 222 (trigger at onset of trial): blurred, 4-ch, 375 async",
+      "223": "Condition code 223 (trigger at onset of trial): blurred, 4-ch, 500 async",
+      "191": "Code 191: not documented upstream (EEG_readme.txt lists no code 191). It occurs once, in sub-08, in the sample between code 190 and code 1, and 190 OR 1 = 191 bitwise, so it looks like the two codes overlapping; it is kept as recorded"
+    }
+  },
+  "sample": {
+    "Description": "Index (0-based) of the first sample of the code in the 256 Hz recording"
+  }
+}

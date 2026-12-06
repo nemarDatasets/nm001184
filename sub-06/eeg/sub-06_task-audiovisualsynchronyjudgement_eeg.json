@@ -1,0 +1,30 @@
+{
+  "TaskName": "audiovisualsynchronyjudgement",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 256.0,
+  "SoftwareFilters": {
+    "Upstream decimation": {
+      "Description": "The upstream record states that the Biosemi files were decimated by the data providers before deposit (record: to 512 Hz; the BDF headers say 256 Hz); no software filter parameters are documented"
+    }
+  },
+  "RecordingDuration": 6238.0,
+  "RecordingType": "continuous",
+  "EEGReference": "CMS (Common Mode Sense) electrode of the BioSemi ActiveTwo system; no offline re-referencing in these files (the average over the 64 scalp channels is not zero)",
+  "EEGGround": "CMS (Common Mode Sense) and DRL (Driven Right Leg) passive electrodes, as stated in the paper",
+  "EEGPlacementScheme": "BioSemi 64-channel cap, described in the paper as a 10-20 Ag-AgCl electrode system; channels are labelled A1-A32 and B1-B32 as in the BDF header",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 4,
+  "TriggerChannelCount": 1,
+  "TaskDescription": "Participants watched a silent video of a female speaker uttering a tri-syllabic English nonword while a noise-vocoded recording of the nonword was played with an audio lag of 250, 375 or 500 ms, and judged by key press whether the mouth movements and the speech sound were in-sync or out-of-sync. Visual reliability (non-blurred or blurred video) and acoustic reliability (32-channel or 4-channel noise vocoding) were varied; 12 blocks of 80 trials.",
+  "Instructions": "Judge whether the mouth movements and the speech sound are in-sync or out-of-sync; press the '1' key for in-sync and the '2' key for out-of-sync (paper, Methods).",
+  "ManufacturersModelName": "ActiveTwo",
+  "HardwareFilters": {
+    "BDF header prefilter field": {
+      "Description": "HP: DC; LP: 52 Hz (every EEG and EXG channel); Status channel: No filtering"
+    }
+  }
+}

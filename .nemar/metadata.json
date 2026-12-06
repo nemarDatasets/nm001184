@@ -29,7 +29,7 @@
   ],
   "title": "Influence of Stimulus Reliability on Audiovisual Integration (AVOAE)",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
   "modalities": [
     "eeg"
@@ -44,8 +44,8 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains EEG recordings from 17 participants performing an audiovisual task designed to examine how the reliability of auditory and visual stimuli influences multisensory integration. Data were recorded with a Biosemi system at 256 Hz and converted to BIDS without altering the signal values. The dataset accompanies a study of the neurophysiology underlying audiovisual integration under varying stimulus reliability.",
-  "methods_description": "EEG was recorded with a Biosemi system and stored as BDF files with a sampling frequency of 256 Hz. The study was conducted at the Center for Mind and Brain, University of California, Davis. Participants gave informed consent. The BIDS conversion kept the signals unmodified, and only header date, patient and recording fields were anonymised.",
+  "description": "This dataset contains continuous EEG recordings (BioSemi ActiveTwo, 64-channel cap plus EXG channels, 256 Hz in the deposited files) from 17 participants who judged whether noise-vocoded nonword speech and the speaker's video were in-sync or out-of-sync, with the acoustic and visual reliability of the stimuli varied. The files are the upstream providers' decimated recordings (acquisition at 1024 Hz per the paper), converted to BIDS with events from the Status channel.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system and stored as BDF files with 256 samples per second in the deposited files. The upstream providers decimated the files before deposit. The study was conducted at the Center for Mind and Brain, University of California, Davis and approved by the university's Ethics Review Board. The BIDS conversion renamed the files, wrote sidecars and events from the Status channel, and replaced the header date and identification fields; sample values were not changed.",
   "keywords": [
     {
       "term": "EEG"

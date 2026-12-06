@@ -1,7 +1,7 @@
 {
   "Name": "Influence of Stimulus Reliability on Audiovisual Integration (AVOAE)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Hannah Shatzer",
@@ -10,7 +10,14 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/bt8mngzd35.1",
-      "URL": "https://data.mendeley.com/datasets/bt8mngzd35/1"
+      "URL": "https://data.mendeley.com/datasets/bt8mngzd35/1",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Decimation of the BioSemi recordings by the upstream data providers",
+      "Description": "The upstream record states that its Biosemi BDF files were decimated before deposit (record text: to 512 Hz; the BDF headers declare 256 Hz, prefilter HP: DC; LP: 52 Hz). The decimation was done upstream; this dataset only renames the files, rewrites the sidecars, anonymises the header date and identification fields and adds events from the Status channel."
     }
   ],
   "ReferencesAndLinks": [
@@ -20,6 +27,6 @@
   "EthicsApprovals": [
     "The study was conducted at the Center for Mind and Brain at the University of California, Davis and was approved by the university’s Ethics Review Board as compliant with the World Medical Association Declaration of Helsinki. Subjects signed an informed consent form per the ethical guidelines of the Ethics Review Board and were compensated monetarily for participation."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the upstream data record (doi:10.17632/bt8mngzd35.1) and the associated publication (doi:10.1111/ejn.13843)."
 }
