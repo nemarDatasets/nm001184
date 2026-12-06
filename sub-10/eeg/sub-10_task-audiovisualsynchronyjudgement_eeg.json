@@ -10,7 +10,7 @@
   },
   "RecordingDuration": 5833.0,
   "RecordingType": "continuous",
-  "EEGReference": "CMS (Common Mode Sense) electrode of the BioSemi ActiveTwo system; no offline re-referencing in these files (the average over the 64 scalp channels is not zero)",
+  "EEGReference": "Not stated in the paper; the BioSemi ActiveTwo system records each electrode relative to its CMS (Common Mode Sense) electrode; no offline re-referencing in these files",
   "EEGGround": "CMS (Common Mode Sense) and DRL (Driven Right Leg) passive electrodes, as stated in the paper",
   "EEGPlacementScheme": "BioSemi 64-channel cap, described in the paper as a 10-20 Ag-AgCl electrode system; channels are labelled A1-A32 and B1-B32 as in the BDF header",
   "EEGChannelCount": 64,

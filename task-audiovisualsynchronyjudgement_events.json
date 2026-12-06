@@ -28,7 +28,7 @@
       "trial_blurred_4ch_250async": "Condition code 221 (trigger at onset of trial): blurred, 4-ch, 250 async",
       "trial_blurred_4ch_375async": "Condition code 222 (trigger at onset of trial): blurred, 4-ch, 375 async",
       "trial_blurred_4ch_500async": "Condition code 223 (trigger at onset of trial): blurred, 4-ch, 500 async",
-      "undocumented_code_191": "Code 191: not documented upstream (EEG_readme.txt lists no code 191). It occurs once, in sub-08, in the sample between code 190 and code 1, and 190 OR 1 = 191 bitwise, so it looks like the two codes overlapping; it is kept as recorded"
+      "undocumented_code_191": "Code 191: not documented upstream"
     }
   },
   "value": {
@@ -52,7 +52,7 @@
       "221": "Condition code 221 (trigger at onset of trial): blurred, 4-ch, 250 async",
       "222": "Condition code 222 (trigger at onset of trial): blurred, 4-ch, 375 async",
       "223": "Condition code 223 (trigger at onset of trial): blurred, 4-ch, 500 async",
-      "191": "Code 191: not documented upstream (EEG_readme.txt lists no code 191). It occurs once, in sub-08, in the sample between code 190 and code 1, and 190 OR 1 = 191 bitwise, so it looks like the two codes overlapping; it is kept as recorded"
+      "191": "Code 191: not documented upstream"
     }
   },
   "sample": {
