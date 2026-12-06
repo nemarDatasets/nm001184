@@ -1,10 +1,35 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Influence of Stimulus Reliability on Audiovisual Integration (AVOAE)",
+  "description": "Continuous 64-channel scalp EEG (BioSemi ActiveTwo) from 17 participants performing an audiovisual synchrony judgement task. Silent videos of a speaker uttering nonwords were paired with noise-vocoded speech lagging by 250, 375 or 500 ms. Visual reliability (blurred or non-blurred video) and acoustic reliability (4- or 32-channel vocoding) were manipulated to study how stimulus reliability affects audiovisual integration. The files are the data providers' decimated BDF recordings, converted to BIDS with events derived from the Status channel. The BDF headers declare a sampling rate of 256 Hz (the upstream record text says 512 Hz, which matches neither the headers nor the file lengths), and this dataset follows the headers. The upstream data record lists Hannah Shatzer and Antoine Shahin as contributors; the associated paper (Shatzer, Shen, Kerlin, Pitt and Shahin, Eur J Neurosci 2018) has five authors.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system plus EXG ocular channels. Participants completed 12 blocks of 80 trials, pressing a key to report whether the mouth movements and speech sound were in sync or out of sync. Trial design crossed 3 asynchrony levels, 2 visual reliability levels and 2 acoustic reliability levels, giving 12 conditions. Events were extracted from the BioSemi Status channel trigger codes.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Hannah Shatzer": {},
     "Antoine Shahin": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "audiovisual integration"
+    },
+    {
+      "term": "stimulus reliability"
+    },
+    {
+      "term": "synchrony judgement"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "noise-vocoded speech"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/bt8mngzd35.1",
@@ -27,14 +52,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Influence of Stimulus Reliability on Audiovisual Integration (AVOAE)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "5.29 GB (18 files)"
   ],
@@ -44,26 +66,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains continuous EEG recordings (BioSemi ActiveTwo, 64-channel cap plus EXG channels, 256 Hz in the deposited files) from 17 participants who judged whether noise-vocoded nonword speech and the speaker's video were in-sync or out-of-sync, with the acoustic and visual reliability of the stimuli varied. The files are the upstream providers' decimated recordings (acquisition at 1024 Hz per the paper), converted to BIDS with events from the Status channel.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system and stored as BDF files with 256 samples per second in the deposited files. The upstream providers decimated the files before deposit. The study was conducted at the Center for Mind and Brain, University of California, Davis and approved by the university's Ethics Review Board. The BIDS conversion renamed the files, wrote sidecars and events from the Status channel, and replaced the header date and identification fields; sample values were not changed.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "audiovisual integration"
-    },
-    {
-      "term": "stimulus reliability"
-    },
-    {
-      "term": "multisensory perception"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "111a68f978987cfaf89741cc4dd701e7a35e0461d9cd680332056cbd1601de52"
+  "source_hash": "7c7f42edd00f11025854ae522ab0dfd0c968d8349a2bab43542cf73b6061cbeb"
 }
