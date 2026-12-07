@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Influence of Stimulus Reliability on Audiovisual Integration (AVOAE)",
-  "description": "Continuous 64-channel scalp EEG (BioSemi ActiveTwo) from 17 participants performing an audiovisual synchrony judgement task. Silent videos of a speaker uttering nonwords were paired with noise-vocoded speech at three asynchronies, with visual (blurred or non-blurred) and acoustic (32- or 4-channel vocoding) reliability manipulated across 12 conditions. The recordings are the data providers' decimated files, converted to BIDS with events derived from the Status trigger channel.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system plus eight EXG channels. The upstream files were decimated by the data providers, and the BDF headers declare 256 Hz. Participants completed 12 blocks of 80 trials, judging whether the audio and video were in sync (key 1) or out of sync (key 2). Events were extracted from the Status channel with the trigger codes kept as recorded.",
+  "description": "Continuous 64-channel scalp EEG (BioSemi ActiveTwo) with four ocular channels from 17 participants performing an audiovisual synchrony judgement task. Participants judged whether the mouth movements and the noise-vocoded speech of nonword stimuli were in sync. The design crossed three audio lags (250, 375, 500 ms), two visual reliability levels (blurred or non-blurred video) and two acoustic reliability levels (4- or 32-channel vocoding). The files are the data providers' decimated recordings, converted to BIDS with events derived from the Status channel.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system plus ocular channels. Participants completed 12 blocks of 80 trials, pressing a key to report in-sync or out-of-sync. The upstream files were decimated by the data providers. Events were extracted from the Status trigger channel with codes kept as recorded.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,10 +21,10 @@
       "term": "stimulus reliability"
     },
     {
-      "term": "synchrony judgement"
+      "term": "speech perception"
     },
     {
-      "term": "speech perception"
+      "term": "synchrony judgement"
     },
     {
       "term": "Electroencephalography",
@@ -65,8 +65,9 @@
   "formats": [
     ".bdf",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c5ad1dfd24dc8d797d7269a3ad15bf76db75e5de999f1106696fb1623dd41799"
+  "source_hash": "b9f9163a5ac44d74bb6c68c6a465d8e196df988bb331700e7e7e15a09fe34f22"
 }
